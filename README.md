@@ -38,6 +38,7 @@
 ### Step 12: 
   Stop
 # Program:
+```
 #include <stdio.h>
 
 void swapv(int x, int y)
@@ -85,6 +86,7 @@ printf("\nAfter swapr: a = %d, b = %d\n", a, b);
 
 return 0;
 }
+```
 # Output:
 <img width="995" height="608" alt="image" src="https://github.com/user-attachments/assets/7ff2d042-16de-4725-8aad-f877069de591" />
 
@@ -124,6 +126,7 @@ return 0;
 ### Step 10:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int fibo(int x)
@@ -158,6 +161,7 @@ for (i = 0; i < n; i++)
 
 return 0;
 }
+```
 # Output:
 <img width="995" height="328" alt="image" src="https://github.com/user-attachments/assets/332b0a19-527d-41b7-b692-03baa67eec28" />
 
@@ -201,6 +205,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 void printEvenOdd(int cur, int limit) { if (cur > limit)
@@ -236,6 +241,7 @@ printEvenOdd(lowerLimit, upperLimit);
 
 return 0;
 }
+```
 # Output:
 <img width="811" height="251" alt="image" src="https://github.com/user-attachments/assets/14d2bcf3-c48f-4cfb-bc24-6fbfa24e429e" />
 
@@ -280,6 +286,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 #include <stdlib.h>
@@ -324,6 +331,7 @@ free(ptr);
 
 return 0;
 }
+```
 # Output:
 <img width="818" height="294" alt="image" src="https://github.com/user-attachments/assets/b002ff93-22be-424a-bd57-4e2dc597a735" />
 
@@ -362,6 +370,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 void displayArray(int *arr, int size);
@@ -396,6 +405,7 @@ for (i = 0; i < size; i++) {
     
 }
 }
+```
 # Output:
 <img width="805" height="280" alt="image" src="https://github.com/user-attachments/assets/b96a41d8-3b08-4811-907d-6f54040ccb5e" />
 
